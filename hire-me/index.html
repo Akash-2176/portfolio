@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Akash Murugesan, product engineer</title>
+<meta name="claude:search" content="A one-page hire-me portfolio for a product and backend engineer. It opens with a short pitch and an illustration of three builds, then cards for each project with code links, real shipped work, a short work history and a contact band with email, LinkedIn and GitHub. White page with orange accents in a clean sans-serif, like a personal landing page or online resume.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#14100e);--ink:light-dark(#1c1d22,#f3ece8);--soft:light-dark(#5b5c66,#b8aea8);
+--line:light-dark(#efe6e2,#2c2420);--panel:light-dark(#fff6f2,#1e1714);--deep:light-dark(#D74018,#ff8a63);--hot:#FF6A3D;
+--card:light-dark(#ffffff,#1a1411)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-x:clip}
+a{color:var(--deep)}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1140px;margin:0 auto}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:10px}
+h3{font-size:21px}
+p{margin:0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--hot)}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.pri{background:var(--hot);color:#fff}
+.sec{color:var(--deep);background:transparent}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+
+/* hero */
+.hero{background:radial-gradient(70% 90% at 100% 0%,color-mix(in srgb,var(--hot) 22%,transparent),transparent 70%),radial-gradient(45% 60% at 0% 100%,color-mix(in srgb,var(--deep) 10%,transparent),transparent 70%),var(--bg);padding-top:clamp(28px,5vw,64px)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:clamp(28px,5vw,56px);flex-wrap:wrap}
+.name{font-weight:800;font-size:18px}
+.name span{color:var(--soft);font-weight:500}
+.top a{font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.cta b{overflow-wrap:anywhere}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,5.6vw,58px);color:var(--deep)}
+.hero h1 em{font-style:normal;color:var(--hot)}
+.rule{width:72px;height:5px;border-radius:3px;background:var(--hot);margin:22px 0}
+.lede{font-size:clamp(17px,1.6vw,19px);max-width:60ch;color:var(--ink)}
+.role{margin-top:12px;color:var(--soft);font-weight:500}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 26px;padding:0;list-style:none}
+.facts li{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14.5px;font-weight:500}
+.art svg{width:100%;height:auto;display:block}
+
+/* builds */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--panel);display:grid;place-items:center}
+.card p{color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font-size:13px;font-weight:500;color:var(--deep);background:var(--panel);border-radius:8px;padding:3px 9px}
+.note{font-size:14px;color:var(--soft)}
+.card a.go{font-weight:600;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.card a.go:hover{text-decoration:underline}
+.intro{color:var(--soft);max-width:62ch}
+
+/* shipped */
+.shipped{background:var(--panel)}
+.rows{display:grid;gap:0;margin-top:24px}
+.row{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:8px 32px;padding:22px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row .when{color:var(--deep);font-weight:600}
+.row h3{margin-bottom:6px}
+.row .note{margin-top:6px}
+
+/* history + stack */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.tl{list-style:none;margin:20px 0 0;padding:0}
+.tl li{position:relative;padding:0 0 20px 26px;border-left:2px solid var(--line);margin-left:6px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-8px;top:5px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--hot)}
+.tl b{display:block;font-weight:600}
+.tl .when{font-size:14px;color:var(--soft)}
+.tl p{font-size:15.5px;margin-top:2px}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.stack span{border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-weight:500;font-size:15px}
+.stack span.k{border-color:var(--hot);color:var(--deep)}
+.now{margin-top:26px;padding:18px 20px;border-radius:16px;background:var(--panel);border:1px solid var(--line)}
+.now p+p{margin-top:8px}
+
+/* contact */
+.cta{background:var(--hot);color:#fff}
+.cta h2{color:#fff;max-width:20ch}
+.cta p{max-width:58ch;font-size:18px;margin:6px 0 24px}
+.cta .btn{border-color:#fff}
+.cta .pri{background:#fff;color:#B3330F}
+.cta .sec{color:#fff}
+.cta .btn:focus-visible{outline-color:#fff}
+footer{font-size:14px;color:var(--soft)}
+
+@media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}.hgrid{grid-template-columns:minmax(0,1fr)}.art{max-width:460px}}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap">
+  <div class="top">
+   <div class="name">Akash Murugesan <span>· Karur, Tamil Nadu</span></div>
+   <a href="mailto:akashthewarrior2176@gmail.com">akashthewarrior2176@gmail.com</a>
+  </div>
+  <div class="hgrid">
+   <div>
+    <h1>I build whole products, <em>idea to production.</em></h1>
+    <div class="rule"></div>
+    <p class="lede">I'm a backend and AI engineer. I've built a police festival portal that ran across 30+ stations, worked on fintech microservices at Intellect Design Arena, and I run a small product studio called EzuraArc. I like owning the whole thing: the API, the data, the AI part and getting it live.</p>
+    <p class="role">Looking for a founding, product, forward-deployed or backend engineer role.</p>
+    <ul class="facts">
+     <li>B.E. CSE, graduated May 2026</li>
+     <li>Can join right away</li>
+     <li>Any city or remote</li>
+    </ul>
+    <div class="btns">
+     <a class="btn pri" href="https://www.linkedin.com/in/akashthewarrior2176">Message me on LinkedIn</a>
+     <a class="btn sec" href="https://github.com/Akash-2176">See my GitHub</a>
+    </div>
+   </div>
+   <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 440 400" role="img">
+     <defs>
+      <linearGradient id="gA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6A3D"/><stop offset="1" stop-color="#D74018"/></linearGradient>
+      <linearGradient id="gB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE3D8"/><stop offset="1" stop-color="#FFC9B5"/></linearGradient>
+     </defs>
+     <circle cx="330" cy="90" r="120" fill="#FF6A3D" opacity=".10"/>
+     <path d="M70 360 A260 260 0 0 1 330 100" fill="none" stroke="#FF6A3D" stroke-opacity=".25" stroke-width="3"/>
+     <!-- shadow -->
+     <ellipse cx="225" cy="372" rx="170" ry="14" fill="#D74018" opacity=".10"/>
+
+     <!-- DealPilot kanban card -->
+     <g transform="translate(18,40) rotate(-5)">
+      <rect width="230" height="160" rx="16" fill="var(--card)" stroke="var(--line)" stroke-width="2"/>
+      <rect width="230" height="34" rx="16" fill="url(#gB)"/><rect y="18" width="230" height="16" fill="url(#gB)"/>
+      <circle cx="18" cy="17" r="5" fill="#D74018"/><rect x="30" y="12" width="70" height="10" rx="5" fill="#D74018" opacity=".7"/>
+      <g fill="var(--panel)" stroke="var(--line)">
+       <rect x="14" y="46" width="62" height="100" rx="8"/><rect x="84" y="46" width="62" height="100" rx="8"/><rect x="154" y="46" width="62" height="100" rx="8"/>
+      </g>
+      <rect x="20" y="54" width="50" height="22" rx="5" fill="var(--card)" stroke="var(--line)"/>
+      <rect x="20" y="82" width="50" height="22" rx="5" fill="var(--card)" stroke="var(--line)"/>
+      <rect x="90" y="54" width="50" height="22" rx="5" fill="var(--card)" stroke="var(--line)"/>
+      <rect x="160" y="54" width="50" height="22" rx="5" fill="#FF6A3D"/>
+      <path d="M118 65 q20 -18 46 -2" fill="none" stroke="#D74018" stroke-width="2.5" stroke-dasharray="4 4"/>
+      <path d="M160 63 l6 2 -5 4" fill="none" stroke="#D74018" stroke-width="2.5" stroke-linecap="round"/>
+     </g>
+
+     <!-- KYB checks card -->
+     <g transform="translate(190,150) rotate(4)">
+      <rect width="220" height="150" rx="16" fill="var(--card)" stroke="var(--line)" stroke-width="2"/>
+      <rect x="16" y="16" width="90" height="12" rx="6" fill="var(--ink)" opacity=".75"/>
+      <g font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="var(--soft)">
+       <circle cx="26" cy="54" r="10" fill="#FF6A3D"/><path d="M21 54 l4 4 7 -8" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/><text x="44" y="59">GST</text>
+       <circle cx="26" cy="84" r="10" fill="#FF6A3D"/><path d="M21 84 l4 4 7 -8" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/><text x="44" y="89">Registry</text>
+       <circle cx="26" cy="114" r="10" fill="none" stroke="#D74018" stroke-width="2.5"/><path d="M26 108 v7 M26 119 v1" stroke="#D74018" stroke-width="2.5" stroke-linecap="round"/><text x="44" y="119">Sanctions: review</text>
+      </g>
+      <rect x="150" y="40" width="52" height="52" rx="26" fill="url(#gA)"/>
+      <text x="176" y="72" text-anchor="middle" font-family="Inter,sans-serif" font-size="17" font-weight="800" fill="#fff">40</text>
+     </g>
+
+     <!-- phone with towers -->
+     <g transform="translate(60,200)">
+      <rect width="108" height="176" rx="20" fill="url(#gA)"/>
+      <rect x="8" y="10" width="92" height="156" rx="14" fill="var(--card)"/>
+      <rect x="40" y="16" width="28" height="5" rx="2.5" fill="var(--line)"/>
+      <rect x="18" y="32" width="72" height="40" rx="8" fill="var(--panel)" stroke="#FF6A3D" stroke-width="2"/>
+      <text x="26" y="50" font-family="Inter,sans-serif" font-size="11" font-weight="800" fill="#D74018">5G NR</text>
+      <text x="26" y="64" font-family="Inter,sans-serif" font-size="9" font-weight="500" fill="var(--soft)">n28 · -98 dBm</text>
+      <g fill="var(--line)"><rect x="18" y="82" width="72" height="12" rx="4"/><rect x="18" y="100" width="58" height="12" rx="4"/><rect x="18" y="118" width="66" height="12" rx="4"/></g>
+      <rect x="18" y="140" width="72" height="16" rx="8" fill="#FF6A3D"/>
+     </g>
+     <g transform="translate(372,236)" stroke="#D74018" stroke-width="3" fill="none" stroke-linecap="round">
+      <path d="M0 120 L14 20 L28 120 M5 85 h18 M9 55 h10"/>
+      <path d="M-10 18 a24 24 0 0 1 0 -28 M38 18 a24 24 0 0 0 0 -28" stroke-opacity=".6"/>
+      <path d="M-20 26 a38 38 0 0 1 0 -44 M48 26 a38 38 0 0 0 0 -44" stroke-opacity=".3"/>
+     </g>
+    </svg>
+   </div>
+  </div>
+ </div>
+</header>
+
+<section class="band" id="builds">
+ <div class="wrap">
+  <h2>Three things I built, with the code</h2>
+  <p class="intro">Each one is public on GitHub with a README, tests and a way to run it yourself.</p>
+  <div class="cards" id="cards"></div>
+ </div>
+</section>
+
+<section class="band shipped" id="shipped">
+ <div class="wrap">
+  <h2>Work that shipped to real people</h2>
+  <div class="rows" id="rows"></div>
+ </div>
+</section>
+
+<section class="band" id="history">
+ <div class="wrap two">
+  <div>
+   <h2>Where I've worked</h2>
+   <ul class="tl" id="tl"></ul>
+  </div>
+  <div>
+   <h2>What I work with</h2>
+   <div class="stack" id="stack"></div>
+   <div class="now">
+    <p><b>Right now at EzuraArc</b> I'm building two products: ReturnRoom, a tax-filing workspace for CA firms, and SquadPace, a coaching app for running clubs.</p>
+    <p>I also founded my college's technical club and ran skill classes for juniors at KSR College of Engineering.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band cta" id="contact">
+ <div class="wrap">
+  <h2>Hiring for a founding, product or backend role?</h2>
+  <p>I can start right away, in any city or remote. Email me at <b>akashthewarrior2176@gmail.com</b> or message me on LinkedIn, and let's talk.</p>
+  <div class="btns">
+   <a class="btn pri" href="mailto:akashthewarrior2176@gmail.com">Email me</a>
+   <a class="btn sec" href="https://www.linkedin.com/in/akashthewarrior2176">Message me on LinkedIn</a>
+   <a class="btn sec" href="https://github.com/Akash-2176">GitHub: Akash-2176</a>
+  </div>
+ </div>
+</section>
+
+<footer class="band" style="padding-block:24px">
+ <div class="wrap">Akash Murugesan · Karur, Tamil Nadu, India · akashthewarrior2176@gmail.com · linkedin.com/in/akashthewarrior2176 · github.com/Akash-2176</div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ico={
+ kyb:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D74018" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>',
+ deal:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D74018" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="11" rx="1.5"/><rect x="17" y="4" width="4" height="7" rx="1.5"/></svg>',
+ cell:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D74018" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10v11M9 21l3-11 3 11"/><path d="M8 7a5 5 0 0 0 0 6M16 7a5 5 0 0 1 0 6M5 4a9 9 0 0 0 0 12M19 4a9 9 0 0 1 0 12"/></svg>'
+};
+const builds=[
+ {i:'kyb',t:'KYB Flow',d:'A business verification API in Spring Boot. It runs GST, company registry and sanctions checks in parallel, moves to a backup vendor when one is slow or down, scores risk with a reason for every point, and sends anything unclear to a human reviewer. Claude writes the summary the reviewer reads first.',n:'Built to learn the KYB space. Registry data is mocked.',tags:['Java 21','Spring Boot','Virtual threads','PostgreSQL','Claude API'],u:'https://github.com/Akash-2176/kyb-flow'},
+ {i:'deal',t:'DealPilot',d:'A small AI CRM. Paste an email or call note against a deal and it works out the new stage, the next step, the due date and any risks, and logs why it made each change. The whole pipeline is an MCP server, so an agent like Claude Code can read and update deals.',n:'Built to learn the AI CRM space. Runs on sample deals.',tags:['Spring Boot','MCP server','Claude structured outputs','Rule fallback','CI tests'],u:'https://github.com/Akash-2176/deal-pilot'},
+ {i:'cell',t:'Cell-ID Grabber',d:'An Android app that reads the cell towers a phone can see, 2G to 5G on both SIMs, tags each reading with time and location, and exports a CSV with a SHA-256 hash so the log can be checked later. First built for police cyber-crime field work in Tamil Nadu.',n:'Early release. The APK is on GitHub.',tags:['Kotlin','Android SDK','No third-party libraries','Open source'],u:'https://github.com/Akash-2176/Cell-Id-Grabber'}
+];
+document.getElementById('cards').innerHTML=builds.map(b=>`<article class="card"><div class="ico">${ico[b.i]}</div><h3>${esc(b.t)}</h3><p>${esc(b.d)}</p><p class="note">${esc(b.n)}</p><div class="tags">${b.tags.map(x=>`<span>${esc(x)}</span>`).join('')}</div><a class="go" href="${esc(b.u)}">View the code on GitHub →</a></article>`).join('');
+
+const rows=[
+ {w:'2024',t:'Police festival portal, Namakkal',d:'Registration, live GPS tracking and maps (Leaflet and ESRI) for the Vinayakar Chaturthi festival, deployed across 30+ police stations. Built with a 9-member student team.',n:'A one-time festival deployment.'},
+ {w:'Jan to May 2026',t:'Multi-tenant tax platform for a CA firm',d:'Organisation, team and client workflows, document collection and extraction through SQS workers, role-based access, deployed on AWS EC2. Next.js, NestJS, Prisma and PostgreSQL.',n:'Delivered and paid. The client has parked the rollout for further updates. I\'m now reworking it as ReturnRoom.'},
+ {w:'Jan to Jul 2026',t:'Intellect Design Arena, AI and backend engineer intern',d:'Spring Boot services, PostgreSQL query tuning and legacy upgrades on eMACH.ai's event-driven microservices. Also built RAG on Intellect\'s Knowledge Garden and worked on multi-agent setups.',n:''}
+];
+document.getElementById('rows').innerHTML=rows.map(r=>`<div class="row"><div class="when">${esc(r.w)}</div><div><h3>${esc(r.t)}</h3><p>${esc(r.d)}</p>${r.n?`<p class="note">${esc(r.n)}</p>`:''}</div></div>`).join('');
+
+const tl=[
+ {t:'Founder and CEO, EzuraArc',w:'2026 to now',d:'A product studio taking client builds and growing its own products.'},
+ {t:'AI and backend engineer intern, Intellect Design Arena',w:'Jan to Jul 2026, Hyderabad',d:'Fintech microservices, database tuning, RAG and agents.'},
+ {t:'Full stack developer, CloseFuture',w:'Jun to Oct 2025',d:'A brokerage platform built on Supabase.'},
+ {t:'Backend developer, Hertzworkz',w:'Sep 2024 to Mar 2025',d:'Spring Boot APIs for e-commerce.'}
+];
+document.getElementById('tl').innerHTML=tl.map(x=>`<li><b>${esc(x.t)}</b><span class="when">${esc(x.w)}</span><p>${esc(x.d)}</p></li>`).join('');
+
+const key=['Java','Spring Boot','Node.js','AI agents and RAG','PostgreSQL'];
+const more=['NestJS','Next.js','React','Kotlin','Python','FastAPI','MongoDB','Prisma','AWS EC2, SQS, Lambda','MCP','Claude API','Supabase'];
+document.getElementById('stack').innerHTML=key.map(s=>`<span class="k">${esc(s)}</span>`).join('')+more.map(s=>`<span>${esc(s)}</span>`).join('');
+}
+</script>
+</body>
+</html>
