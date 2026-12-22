@@ -248,7 +248,7 @@ document.getElementById('cards').innerHTML=builds.map(b=>`<article class="card">
 const rows=[
  {w:'2024',t:'Police festival portal, Namakkal',d:'Registration, live GPS tracking and maps (Leaflet and ESRI) for the Vinayakar Chaturthi festival, deployed across 30+ police stations. Built with a 9-member student team.',n:'A one-time festival deployment.'},
  {w:'Jan to May 2026',t:'Multi-tenant tax platform for a CA firm',d:'Organisation, team and client workflows, document collection and extraction through SQS workers, role-based access, deployed on AWS EC2. Next.js, NestJS, Prisma and PostgreSQL.',n:'Delivered and paid. The client has parked the rollout for further updates. I\'m now reworking it as ReturnRoom.'},
- {w:'Jan to Jul 2026',t:'Intellect Design Arena, AI and backend engineer intern',d:'Spring Boot services, PostgreSQL query tuning and legacy upgrades on eMACH.ai's event-driven microservices. Also built RAG on Intellect\'s Knowledge Garden and worked on multi-agent setups.',n:''}
+ {w:'Jan to Jul 2026',t:'Intellect Design Arena, AI and backend engineer intern',d:'Spring Boot services, PostgreSQL query tuning and legacy upgrades on eMACH.ai\'s event-driven microservices. Also built RAG on Intellect\'s Knowledge Garden and worked on multi-agent setups.',n:''}
 ];
 document.getElementById('rows').innerHTML=rows.map(r=>`<div class="row"><div class="when">${esc(r.w)}</div><div><h3>${esc(r.t)}</h3><p>${esc(r.d)}</p>${r.n?`<p class="note">${esc(r.n)}</p>`:''}</div></div>`).join('');
 
